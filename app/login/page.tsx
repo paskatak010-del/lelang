@@ -22,12 +22,6 @@ export default function LoginPage() {
                 Register here
               </Link>
             </p>
-
-            <div className="mt-8 p-4 bg-blue-50 rounded-md border border-blue-200">
-              <p className="text-sm text-foreground-secondary">
-                <strong>Demo Admin:</strong> admin@lelang.com / admin123
-              </p>
-            </div>
           </div>
         </div>
       </main>
